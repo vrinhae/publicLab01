@@ -1,6 +1,7 @@
 //@name [TODO: put your name]
 //@date and version [TODO: date and version]
 //CS245 Lab 1: Find the Missing Number
+import java.util.Arrays;
 class Lab01{
     //method to find the missing number in unsorted array
     //@param int array of given numbers
