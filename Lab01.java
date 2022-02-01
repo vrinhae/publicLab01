@@ -11,9 +11,7 @@ class Lab01{
     }
     
     public static void main(String[] args){
-        int[] test1 = [2,5,7,6,1,3,0]; //returns 4
-        int[] test2 = [0,1]; //returns -1
-        int[] test3 = [5,3,4,2,1]; //returns 0
+    //test your code here
     }
     
 }
