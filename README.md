@@ -17,7 +17,7 @@ Hint: you can use nums.size to figure out the largest possible number within the
 0 <= n <= 1000; where n is the size of the array
 Your class must be called Lab01, and there must contain a method with the signature:
 public static int findMissingNum(int[] nums){}
-Starter code for this assignment is available via https://classroom.github.com/a/TYxiGYKQ.
+Starter code for this assignment is available via [https://classroom.github.com/a/gYDt-elW](https://classroom.github.com/a/gYDt-elW).
 
 
 # Examples
