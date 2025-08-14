@@ -35,15 +35,15 @@ Output: 0                          Explanation: 0 is missing from 0 to 6.
 
 Example 3:
 
-Input: nums = [4,6,2,3,1,5,0]
+Input: nums = [4,6,2,3,5,0]
 
-Output: -1                         Explanation: no number missing from 0 to 6.
+Output: 1                         Explanation: 1 is missing from 0 to 6.
 
 Example 4:
 
 Input: nums = [2,3,1,0]
 
-Output: 4                          Explanation: no number missing from 0 to 4.
+Output: 4                          Explanation: 4 is missing from 0 to 4.
 
 # Submission
 
