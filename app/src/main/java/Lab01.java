@@ -24,7 +24,7 @@ class Lab01{
     
     public static void main(String[] args){
     //test your code here
-        System.out.println(findMissingNumb(int[0, 1, 2, 4]);
+        
     }
     
 }
