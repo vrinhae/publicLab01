@@ -8,7 +8,7 @@ class Lab01{
     //@returns int missing number
     public int findMissingNum(int[] nums){
         //[TODO] your solution to the find the missing number
-        int sum, temp;
+        int sum = 0, temp = 0;
         //sum including missing value
         for(int i = 0; i < nums.length + 1; i++){
             sum += i;
